@@ -14,6 +14,8 @@ Each record includes:
 The dataset was read from a CSV file (`chess_games.csv`) into Spark with an explicit schema and early column pruning to minimize unnecessary data loading.  
 All analyses were executed in **PySpark**, utilizing DataFrame transformations and SQL queries for scalable parallel computation.
 
+I couldn't upload the csv file to github because it was too large but this is the data I used to do my analysis. I have the csv file in my local, just not in the github repo.
+
 ---
 
 ## Performance Analysis
